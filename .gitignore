@@ -1,0 +1,14 @@
+# Зависимости
+node_modules/
+.env
+
+# Файлы базы данных (убираем те, на которых возникла ошибка)
+data/
+*.db
+*.mv.db
+
+# Логи и кэш
+npm-debug.log*
+.eslintcache
+dist/
+build/
